@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basharathff00-code.github.io/Protech-lk/sitemap.xml

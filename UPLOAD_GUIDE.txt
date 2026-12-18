@@ -1,0 +1,23 @@
+PROTECH LK — ARTICLE 2 + BASIC SEO UPDATE
+
+Upload/replace these files in the ROOT of your GitHub repository:
+- index.html (replace existing)
+- android-phone-settings.html (new)
+- sitemap.xml (new)
+- robots.txt (new)
+
+Keep these existing files:
+- article.html
+- style.css
+- script.js
+- privacy.html
+- contact.html
+
+After committing, check:
+1. https://basharathff00-code.github.io/Protech-lk/
+2. https://basharathff00-code.github.io/Protech-lk/android-phone-settings.html
+3. https://basharathff00-code.github.io/Protech-lk/sitemap.xml
+4. https://basharathff00-code.github.io/Protech-lk/robots.txt
+
+SEO note:
+A sitemap helps search engines discover pages, but it does not guarantee indexing or ranking. Once the pages are live, submit the sitemap in Google Search Console. Search Console verification and indexing can take time.
