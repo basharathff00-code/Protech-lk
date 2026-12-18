@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ProTech LK — gaming guides, Android tips, mobile technology and practical tutorials.">
+  <meta name="theme-color" content="#080d18">
+  <title>ProTech LK | Gaming & Mobile Tech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ProTech LK home">
+      <span class="brand-mark">P</span>
+      <span>ProTech <b>LK</b><small>GAMING • MOBILE • TECH</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a class="active" href="#home">Home</a>
+      <a href="#gaming">Gaming</a>
+      <a href="#mobile">Mobile Tips</a>
+      <a href="#latest">Latest</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> YOUR DAILY TECH ZONE</p>
+        <h1>Level up your<br><em>digital world.</em></h1>
+        <p class="hero-copy">Gaming guides, Android tricks and useful technology explained in a simple way.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#latest">Explore articles <span>→</span></a>
+          <a class="button secondary" href="#about">About ProTech LK</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="chip"><span>PT</span><small>TECH<br>HUB</small></div>
+        <div class="float-card card-top">🎮 <span>GAMING<br><b>GUIDES</b></span></div>
+        <div class="float-card card-bottom">📱 <span>MOBILE<br><b>TRICKS</b></span></div>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Website topics">
+      <div><strong>01</strong><span>Gaming guides</span></div>
+      <div><strong>02</strong><span>Android tips</span></div>
+      <div><strong>03</strong><span>Tech tutorials</span></div>
+    </section>
+
+    <section class="section" id="gaming">
+      <div class="section-heading">
+        <div><p class="eyebrow">PLAY SMARTER</p><h2>Gaming <em>zone</em></h2></div>
+        <a href="#latest" class="text-link">Browse articles ↗</a>
+      </div>
+      <div class="feature-grid">
+        <article class="topic-card gaming-card">
+          <div class="topic-icon">🎯</div><p class="tag">GAMING GUIDE</p>
+          <h3>Improve your gameplay with better settings</h3>
+          <p>Learn how to understand sensitivity, controls and performance settings for a smoother gaming experience.</p>
+          <a href="#latest">Explore topic <span>→</span></a>
+        </article>
+        <article class="topic-card pc-card">
+          <div class="topic-icon">🖥️</div><p class="tag">PC GAMING</p>
+          <h3>PC gaming basics made simple</h3>
+          <p>Beginner-friendly explanations of PC components, emulators and common gaming issues.</p>
+          <a href="#latest">Explore topic <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section mobile-section" id="mobile">
+      <div class="section-heading">
+        <div><p class="eyebrow">GET MORE FROM YOUR DEVICE</p><h2>Mobile <em>tips</em></h2></div>
+        <span class="section-note">Simple steps. Useful results.</span>
+      </div>
+      <div class="mobile-grid">
+        <article class="mini-card"><span>⚙️</span><div><h3>Android settings</h3><p>Discover useful features and settings.</p></div></article>
+        <article class="mini-card"><span>📷</span><div><h3>Camera tips</h3><p>Understand camera modes and tools.</p></div></article>
+        <article class="mini-card"><span>🔋</span><div><h3>Battery & performance</h3><p>Learn practical device-care habits.</p></div></article>
+        <article class="mini-card"><span>🛡️</span><div><h3>Privacy & security</h3><p>Make informed choices about safety.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section latest-section" id="latest">
+      <div class="section-heading">
+        <div><p class="eyebrow">FRESH FROM THE HUB</p><h2>Latest <em>articles</em></h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search topics..." aria-label="Search articles"></label>
+      </div>
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-search="android hidden features mobile tips">
+          <div class="article-visual visual-blue">📱</div><div class="article-body"><p class="tag">MOBILE TIPS</p><h3>Useful Android features worth exploring</h3><p>A beginner-friendly introduction to everyday Android tools.</p><span class="read-label">ARTICLE COMING SOON</span></div>
+        </article>
+        <article class="article-card" data-search="gaming performance pc emulator guide">
+          <div class="article-visual visual-purple">🎮</div><div class="article-body"><p class="tag">GAMING</p><h3>Gaming performance: the basics</h3><p>Understand frame rates, graphics settings and smooth gameplay.</p><span class="read-label">ARTICLE COMING SOON</span></div>
+        </article>
+        <article class="article-card" data-search="mobile camera photography tips">
+          <div class="article-visual visual-orange">📸</div><div class="article-body"><p class="tag">HOW TO</p><h3>Get familiar with your phone camera</h3><p>Learn what common camera modes are designed to do.</p><span class="read-label">ARTICLE COMING SOON</span></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No matching topics found. Try another search.</p>
+    </section>
+
+    <section class="about-band" id="about">
+      <div><p class="eyebrow">ABOUT THE WEBSITE</p><h2>Technology should feel <em>simple.</em></h2></div>
+      <p>ProTech LK is an independent blog about gaming and mobile technology. Our goal is to publish clear, helpful and original guides for everyday users.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">P</span><span>ProTech <b>LK</b><small>GAMING • MOBILE • TECH</small></span></a>
+    <div class="footer-links"><a href="#about">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a></div>
+    <p>© <span id="year"></span> ProTech LK. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
